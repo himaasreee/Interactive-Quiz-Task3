@@ -1,0 +1,48 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Quiz layout */
+#answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  #answers {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+}
+
+/* 📱 Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  body {
+    background: #e0f7fa;
+  }
+}
+
+/* 💻 Desktop */
+@media (min-width: 901px) {
+  body {
+    background: #ffffff;
+  }
+}
